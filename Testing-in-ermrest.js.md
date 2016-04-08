@@ -9,4 +9,22 @@ For now, only unit test is used in ermrest.js. Some examples of what might be te
   - According to API, `delete()` method is expected to be defined on `Schema` object.
 
 2. Methods shall generate correct URI path.
-  - There is a `Schema` object with URI `https://dev.isrd.isi.edu/ermrest/catalog/1/schema/legacy`. When it is used to retrieve a `Table` object (using `Schema.getTable(‘dataset’)`), the `Table` object should initialize its URI to be `https://dev.misd.isi.edu/ermrest/catalog/1/schema/legacy/table/dataset`.
+  - There is a `Schema` object with URI `https://dev.isrd.isi.edu/ermrest/catalog/1/schema/legacy`. When it is used to retrieve a `Table` object (using `Schema.getTable(‘dataset’)`), the `Table` object should initialize its URI to be `https://dev.isrd.isi.edu/ermrest/catalog/1/schema/legacy/table/dataset`.
+
+##Fake Backend
+Since we only want to unit test the front end, a fake backend is recommended. That means data returned from the server has to be manually defined in test files (.json).
+
+Pros: 
+-  A fake backend is faster than requesting to the server
+-  It avoids testing things twice (assuming ERMrest backend service has been well tested)
+
+Cons:
+-  It's time-consuming to configure every scenario
+
+##Tools used
+- **Makefile**: to invoke NPM, Bower to install packages necessary for running tests and invoke Karma (which will run the tests).
+- **NPM**: to install NodeJS package, such as Karma and Bower.
+- **Bower**: to install JS libraries, such as Angular and jQuery.
+- **Karma** and **Jasmine**: https://docs.angularjs.org/guide/unit-testing
+
+
