@@ -12,7 +12,7 @@ For now, only unit test is used in ermrest.js. Some examples of what might be te
   - There is a `Schema` object with URI `https://dev.isrd.isi.edu/ermrest/catalog/1/schema/legacy`. When it is used to retrieve a `Table` object (using `Schema.getTable(‘dataset’)`), the `Table` object should initialize its URI to be `https://dev.isrd.isi.edu/ermrest/catalog/1/schema/legacy/table/dataset`.
 
 ##Fake Backend
-Since we only want to unit test the front end, a fake backend is recommended. That means data returned from the server has to be manually defined in test files (.json).
+Since we only want to unit test the front end, a fake backend is recommended (by AngularJS testing team). That means data returned from the server has to be manually defined in test files (.json).
 
 Pros: 
 -  A fake backend is faster than requesting to the server
