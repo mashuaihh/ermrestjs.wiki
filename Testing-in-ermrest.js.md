@@ -1,5 +1,5 @@
 ##ERMrest.js
-ERMrest.js is a JS library for REMrest services. It uses container-like objects (Schema, Table, Column...) and puts management methods on them. For example, `Schema.delete()` is used to delete this schema. Detailed can be viewed here: https://github.com/informatics-isi-edu/ermrestjs/wiki/ERMrest-Programmatic-API-Sketch
+ERMrest.js is a JS library for REMrest services. It uses container-like objects (Schema, Table, Column...) and puts management methods on them. For example, `Schema.delete()` is used to delete this schema. The API sketch can be viewed here: https://github.com/informatics-isi-edu/ermrestjs/wiki/ERMrest-Programmatic-API-Sketch
 
 ##What to test
 For now, only unit test is used in ermrest.js. Some examples of what might be tested:
