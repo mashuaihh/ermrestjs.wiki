@@ -25,6 +25,10 @@ Cons:
 - **Makefile**: to invoke NPM, Bower to install packages necessary for running tests and invoke Karma (which will run the tests).
 - **NPM**: to install NodeJS package, such as Karma and Bower.
 - **Bower**: to install JS libraries, such as Angular and jQuery.
-- **Karma** and **Jasmine**: https://docs.angularjs.org/guide/unit-testing
+- **Karma**: Karma is a JavaScript command line tool that can be used to spawn a web server which loads your application's source code and executes your tests. You can configure Karma to run against a number of browsers, which is useful for being confident that your application works on all browsers you need to support. Karma is executed on the command line and will display the results of your tests on the command line once they have run in the browser.
+- **Jasmine**: Jasmine provides functions to help with structuring your tests and also making assertions.
+
+More about Karma and Jasmine: https://docs.angularjs.org/guide/unit-testing
+
 
 
