@@ -54,5 +54,5 @@ The tests will be run using (which is specified by Makefile and wrapped in `npm 
 ```sh
 node_modules/.bin/karma start test/karma.conf.js
 ```
-`karma.conf.js` specifies what browsers (Chrome, Firefox...) will be used to test, what files (libraries and test files) will be loaded in the browser and testing framework (Jasmine), etc.
+`karma.conf.js` specifies what browsers (Chrome, Firefox...) to be used to test, what files (libraries and test files) to be loaded in the browser and testing framework (Jasmine) to be employed, etc.
 
