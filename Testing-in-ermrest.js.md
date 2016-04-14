@@ -106,4 +106,10 @@ Manually input the data (such as `{data: "Hello"}`) is cumbersome. `JSONFixtures
 $httpBackend.whenGET('http://sample/resource').respond(getJSONFixture('catalog.1.schema.data.json'));
 ```
 To set up fixtures requires some configuration in `karma.conf.js` (Karma's conf file) and some libraries be included (`jQuery`, `jasmine-jquery`). Comments in `karma.conf.js` are self-explanatory as to how to configure fixtures.
-####Some drawbacks
+
+##Some thoughts
+Using the fake backend might make it hard to write test.
+
+The mock data is good when we need some data to test the construction of objects using these data. But in some cases, we only need to make sure the correct URL is generated so we can save the trouble of mocking response data and only test the URL.
+
+
