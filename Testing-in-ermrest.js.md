@@ -62,3 +62,4 @@ node_modules/.bin/karma start test/karma.conf.js
 ###$httpBackend and JSONFixtures
 flush
 ###Potential drawbacks using existing testing method
+
