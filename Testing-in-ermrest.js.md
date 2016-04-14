@@ -57,9 +57,9 @@ node_modules/.bin/karma start test/karma.conf.js
 `karma.conf.js` specifies what browsers (Chrome, Firefox...) to be used to test, what files (libraries and test files) to be loaded in the browser and testing framework (Jasmine) to be employed, etc.
 
 ##How to write tests
-###Including AngularJS module
-###Injecting AngularJS services
-###$httpBackend and JSONFixtures
+####Including AngularJS module
+####Injecting AngularJS services
+####$httpBackend and JSONFixtures
 flush
-###Potential drawbacks using existing testing method
+####Potential drawbacks using existing testing method
 
